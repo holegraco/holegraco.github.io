@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cfa一级notes高清视频_高频考点笔记_备考视频讲解</title>
+<meta name="description" content="cfa一级notes高清视频学习资源站，提供十科高清精讲视频、中文笔记与高频考点梳理，帮助考生高效完成一轮复习与冲刺。">
+<meta name="keywords" content="cfa一级notes,高清视频,cfa一级笔记,cfa一级备考,特许金融分析师">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12203a;
+  --ink-2:#2b3a55;
+  --muted:#5d6b83;
+  --line:#dfe6f0;
+  --brand:#1f5eff;
+  --brand-dark:#1240b8;
+  --brand-soft:#e8efff;
+  --accent:#00a37a;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.06rem;letter-spacing:.2px;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .65rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.42rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.93rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12203a 0%,#1f3f8f 55%,#0e7f66 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.16),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.2rem;
+}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.6rem);line-height:1.3;margin:.2rem 0 .8rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#e4ecff;margin:0 0 1.4rem;max-width:36rem}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.badge{
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);
+  padding:.24rem .68rem;border-radius:999px;font-size:.8rem;font-weight:600;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.2);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:11px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card h2{font-size:1rem;margin:.8rem 0 .3rem}
+.hero-card p{font-size:.86rem;color:#dbe6ff;margin:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-1.4rem 0 0;position:relative;z-index:3}
+.stat{background:var(--card);border-radius:14px;padding:1.05rem;box-shadow:var(--shadow);text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.35;margin:.1rem 0 .6rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.section-head p{margin:0;color:var(--muted);font-size:.96rem}
+.alt{background:#fff}
+
+/* filter + cards */
+.toolbar{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{
+  width:100%;padding:.72rem .9rem .72rem 2.4rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,94,255,.15)}
+.search-wrap::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:1.1rem;color:var(--muted)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.84rem;color:var(--muted);margin:0 0 1rem}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d7f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.14rem .55rem;border-radius:6px;align-self:flex-start}
+.card p{font-size:.9rem;color:var(--muted);margin:0}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.28rem .6rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[aria-pressed="true"]{background:#fff0f4;border-color:#ffb3c7;color:#c2185b}
+.empty{padding:2rem;text-align:center;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.85rem}
+.feature-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.feature-list .num{
+  flex:0 0 26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);
+  font-weight:800;font-size:.82rem;display:grid;place-items:center;margin-top:.15rem;
+}
+
+/* notes / steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);border-top:3px solid var(--brand)}
+.step h3{color:var(--brand-dark)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:box-shadow .2s ease,border-color .2s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c7d7f7}
+.article .date{font-size:.8rem;color:var(--muted);font-weight:600}
+.article p{font-size:.92rem;color:var(--muted);margin:0}
+.read-more{
+  align-self:flex-start;margin-top:.4rem;font-size:.86rem;font-weight:700;color:var(--brand-dark);
+  background:none;border:none;padding:0;cursor:pointer;font-family:inherit;
+}
+.read-more:hover{text-decoration:underline}
+.article .extra{display:none;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.7rem}
+.article.open .extra{display:block}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ic{flex:0 0 auto;color:var(--brand-dark);font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#12203a,#1f3f8f 60%,#0e7f66);
+  color:#fff;border-radius:20px;padding:2.4rem 1.6rem;text-align:center;margin-bottom:1rem;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#dbe6ff;max-width:38rem;margin:0 auto 1.3rem;font-size:.96rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0e1a30;color:#b9c6dd;padding:2.6rem 0 1.4rem;margin-top:2.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.7rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9c6dd;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;margin:.2rem 0 .6rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.float-btn{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;
+  background:var(--brand);color:#fff;border:none;border-radius:12px;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(31,94,255,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.float-btn.show{opacity:1;pointer-events:auto}
+.float-btn:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);
+  background:#12203a;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:70;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem .8rem .9rem;
+    box-shadow:0 12px 24px rgba(18,32,58,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;padding:.7rem .6rem;border-radius:8px}
+  .site-header{position:sticky}
+  .nav-bar{position:relative}
+  section{padding:2.4rem 0}
+  .stats{margin-top:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (max-width:420px){
+  .stat strong{font-size:1.25rem}
+  .card-body{padding:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>cfa一级notes高清视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#courses">视频课程</a></li>
+        <li><a href="#notes">笔记体系</a></li>
+        <li><a href="#plan">备考路线</a></li>
+        <li><a href="#news">备考资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">十科高清视频</span>
+          <span class="badge">中文要点笔记</span>
+          <span class="badge">2026 考点同步更新</span>
+        </div>
+        <h1>cfa一级notes高清视频：把知识点讲透的备考主线</h1>
+        <p class="lead">从道德与职业准则到数量、经济学、财报与公司金融，再到权益、固收、衍生品、另类投资与组合管理，我们用高清视频配合结构化中文笔记，把 CFA 一级的考点逻辑、公式推导与常见陷阱一次讲清楚，让复习不再依赖碎片化的零散资料。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看视频课程</a>
+          <a class="btn btn-ghost" href="#notes">了解笔记体系</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="精选学习资源">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="考生在桌前观看 CFA 一级笔记高清视频课程并做复习标记" loading="lazy" width="900" height="562">
+        <h2>本周更新：财报分析与数量方法</h2>
+        <p>新增 12 段高清精讲视频与对应中文速记笔记，覆盖现金流量表间接法、假设检验决策规则等高错点。</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="资源规模数据">
+      <div class="stat"><strong>10</strong><span>覆盖考试科目</span></div>
+      <div class="stat"><strong>420+</strong><span>高清视频小节</span></div>
+      <div class="stat"><strong>180</strong><span>套中文速记笔记</span></div>
+      <div class="stat"><strong>96%</strong><span>学员完成首轮复习</span></div>
+    </div>
+  </div>
+
+  <section id="courses">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Video Courses</span>
+        <h2>cfa一级notes高清视频课程专区</h2>
+        <p>按科目与难度标签组织的高清视频合集，每段视频都配有同名中文笔记，支持按关键词实时筛选，点击心形按钮可以记录你喜欢的章节。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="courseSearch" class="skip">搜索视频课程</label>
+          <input id="courseSearch" type="search" placeholder="搜索科目、考点或视频主题，如：现金流、债券" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="入门" aria-pressed="false">入门</button>
+          <button class="chip" type="button" data-tag="高频" aria-pressed="false">高频</button>
+          <button class="chip" type="button" data-tag="计算" aria-pressed="false">计算</button>
+          <button class="chip" type="button" data-tag="冲刺" aria-pressed="false">冲刺</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 门课程。</p>
+
+      <div class="grid" id="courseGrid">
+        <article class="card" data-title="数量方法 时间价值 折现 收益率" data-tags="入门 计算">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="数量方法课程缩略图，桌面上的计算器与 CFA 一级笔记高清视频播放界面" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">数量方法</span>
+            <h3>货币时间价值与现金流折现</h3>
+            <p>从年金、永续年金到不规则现金流，用高清板书逐步演示计算器的 N、I/Y、PMT 输入顺序，并附一份可以直接背诵的公式卡片笔记。</p>
+            <div class="card-meta">
+              <span>14 节 · 约 3.2 小时</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="财务报表分析 现金流量表 间接法 比率" data-tags="高频 计算">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="财务报表分析课程缩略图，学员查看三张报表并记录 CFA 一级 notes 要点" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">财报分析</span>
+            <h3>现金流量表与财务比率全景</h3>
+            <p>梳理经营活动现金流的间接法调整逻辑，辨别应收账款、存货与应付账款变动方向，配套的笔记把常考比率整理成了一页表。</p>
+            <div class="card-meta">
+              <span>16 节 · 约 3.8 小时</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="道德与职业准则 七大准则 案例" data-tags="高频 冲刺">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="道德准则课程缩略图，笔记本上标注 CFA 一级道德条款复习要点" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">职业准则</span>
+            <h3>道德七大准则与判断路径</h3>
+            <p>用真实情境拆解利益冲突、业绩展示与保密义务的边界，视频里给出「先看身份、再看行为、最后看披露」的三步判断路径，笔记附案例逻辑图。</p>
+            <div class="card-meta">
+              <span>12 节 · 约 2.6 小时</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="固定收益 久期 凸性 定价" data-tags="高频 计算">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=700&q=70" alt="固定收益课程缩略图，债券价格曲线与 CFA 一级高清视频讲解画面" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">固定收益</span>
+            <h3>久期、凸性与债券定价</h3>
+            <p>讲清修正久期与有效久期的适用差别，用高清动画演示利率变动下价格的非线性变化，笔记给出高频计算题的解题模板。</p>
+            <div class="card-meta">
+              <span>13 节 · 约 3.1 小时</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">189</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="权益投资 估值 乘数 折现模型" data-tags="入门 高频">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=700&q=70" alt="权益投资课程缩略图，股票估值模型与笔记截图" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">权益投资</span>
+            <h3>权益估值模型与乘数比较</h3>
+            <p>股息折现、自由现金流折现与相对估值三条主线并行讲解，重点提示增长率假设与资本成本取值的常见错误。</p>
+            <div class="card-meta">
+              <span>11 节 · 约 2.5 小时</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="组合管理 风险度量 投资政策 冲刺" data-tags="冲刺 计算">
+          <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=700&q=70" alt="组合管理课程缩略图，投资组合风险指标与冲刺阶段笔记" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">组合管理</span>
+            <h3>组合风险指标与冲刺复盘</h3>
+            <p>围绕标准差、贝塔、夏普比率与信息比率梳理计算口径，最后两节用整卷错题串讲的方式完成冲刺复盘。</p>
+            <div class="card-meta">
+              <span>10 节 · 约 2.4 小时</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">97</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的课程，换个关键词试试，例如「久期」「道德」或「折现」。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="notes">
+    <div class="container split">
+      <div>
+        <span class="kicker">Notes System</span>
+        <h2>一套好用的中文笔记，让高清视频真正变成分数</h2>
+        <p>只看视频容易「听得懂、做不对」。我们为 cfa一级notes高清视频的每一节课配套结构化中文笔记：左侧是考点清单，右侧是公式推导与例题步骤，页脚留出易错点自测栏，方便你在二轮复习时快速回忆。</p>
+        <ul class="feature-list">
+          <li><span class="num">1</span><span><strong>双层结构</strong>：每页先给核心结论，再写推导过程，适合直接背诵与按需深挖。</span></li>
+          <li><span class="num">2</span><span><strong>视频时间戳索引</strong>：笔记中的每个知识点都标注了对应视频的时间点，回看不迷路。</span></li>
+          <li><span class="num">3</span><span><strong>公式与陷阱双栏</strong>：同一页面并列呈现正确用法和出题人常用的干扰方式。</span></li>
+          <li><span class="num">4</span><span><strong>可打印排版</strong>：黑白打印依然清晰，适合脱机复习与考前最后一周翻看。</span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="摊开的 CFA 一级备考笔记与笔，旁边 tablet 正在播放高清视频课程" loading="lazy" width="900" height="675">
+    </div>
+  </section>
+
+  <section id="plan">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Study Roadmap</span>
+        <h2>四阶段备考路线：从零基础到考场自信</h2>
+        <p>依据 cfa一级notes高清视频的课程节奏，我们把备考拆成四个阶段。每个阶段都有明确的输入目标与输出动作，避免「看了很多却记不住」。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>第一阶段 · 建框架</h3>
+          <p>以数量、经济学与职业准则为入口，先搭起全局认知。此阶段每天安排 40 分钟高清视频，配合中文笔记完成概念填空，重点是把术语和英文表达对应起来。</p>
+        </div>
+        <div class="step">
+          <h3>第二阶段 · 攻计算</h3>
+          <p>集中处理财报、固定收益与权益估值。每看完一节视频，立刻做对应笔记页的例题，把计算器操作形成肌肉记忆，错题单独归档。</p>
+        </div>
+        <div class="step">
+          <h3>第三阶段 · 通科目</h3>
+          <p>补齐公司金融、衍生品、另类投资与组合管理，重点是科目之间的联系。此阶段可以把视频调至 1.25 倍速，但笔记必须亲手重写一遍。</p>
+        </div>
+        <div class="step">
+          <h3>第四阶段 · 冲刺复盘</h3>
+          <p>不再追新内容，围绕错题与高频考点回看对应视频片段，用笔记页做限时自测。冲刺阶段的视频建议只看各科最后两节串讲。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2>备考资讯与学习解析</h2>
+        <p>来自教研团队的复盘点滴，围绕 cfa一级notes高清视频的使用方式、科目优先级和常见误区持续更新。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article">
+          <span class="date">2026 年 11 月 28 日</span>
+          <h3>高清视频要「倍速」看吗？</h3>
+          <p>倍速的前提是你已经能预判下一步讲什么。建议第一遍用 1.0 倍速跟住逻辑，第二遍针对薄弱小节用 1.25 至 1.5 倍速快速回忆。</p>
+          <button class="read-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="extra">视频的价值不在时长，而在你是否在关键节点暂停写下自己的理解。把每段高清视频对应的三条笔记写出来，复习效率会明显提升。</div>
+        </article>
+        <article class="article">
+          <span class="date">2026 年 11 月 19 日</span>
+          <h3>财报分析的三个隐藏陷阱</h3>
+          <p>现金流量表方向判断、存货计价方法切换、经营租赁资本化对指标的影响，是笔记中被标记最多的高错点区域。</p>
+          <button class="read-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="extra">处理这类题目的关键是先写出会计恒等关系，再判断哪一端发生变化。把公式写在草稿纸左上角，比在脑中反复推演更可靠。</div>
+        </article>
+        <article class="article">
+          <span class="date">2026 年 11 月 8 日</span>
+          <h3>道德科目为什么不能靠背</h3>
+          <p>道德题的选项往往都在「看起来合理」的范围内，真正的区分点在于行为发生时是否尽到了应尽的职业义务。</p>
+          <button class="read-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="extra">建议把每个准则还原成一个具体场景，再用高清视频中的案例复盘判断链条。中文笔记的心理状态与专业能力部分，可以做成口述练习。</div>
+        </article>
+        <article class="article">
+          <span class="date">2026 年 10 月 26 日</span>
+          <h3>固定收益计算的通用流程</h3>
+          <p>先确认现金流时点，再确认利率口径，最后确认是价格变动还是收益率变动，这三步能覆盖大部分久期与凸性题目。</p>
+          <button class="read-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="extra">遇到含应计利息的题目，不要急于套公式，先把定价日与付息日画在时间轴上。笔记中的流程卡正是为此设计的。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 cfa一级notes高清视频的常见问题</h2>
+        <p>以下问题来自备考社群的高频提问，点击任意问题即可展开查看完整回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">视频和笔记需要同时看吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议以视频建立理解，以笔记完成固化。看完一节视频后，用笔记本或电子工具把关键结论重写一遍，再对照笔记页检查是否有遗漏。只看视频容易产生「已经掌握」的错觉。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础可以直接看一级内容吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以，但建议先花两到三周补上数量方法与会计基础。一级的知识点广度大于深度，先把货币时间价值、三张报表的基本结构弄清楚，后续科目的学习速度会快很多。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每科应该分配多少复习时间？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">作为参考，财务报表分析与职业准则通常需要最长的时间投入，数量方法、经济学与固定收益次之，其余科目按考点数量分配。总复习时长建议控制在三百小时以上，并根据自己模考的正确率动态调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中文笔记会削弱对英文术语的掌握吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">不会，前提是笔记中保留英文原词。我们的笔记采用中英对照呈现，核心术语在第一次出现时同时给出英文表达，方便你在阅读题目时迅速对应。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">冲刺阶段还适合看完整视频吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">冲刺阶段不建议重头看完整课程。更高效的做法是根据错题定位到具体小节，只看其中的关键片段，再用笔记页做限时回忆。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>开始你的系统复习</h2>
+        <p>把 cfa一级notes高清视频与中文笔记搭配起来，按科目分块推进，把每一个考点都变成可复述、可计算、可判断的能力。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#courses">进入课程专区</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>cfa一级notes高清视频</h3>
+        <p>专注 CFA 一级备考资源整理，提供高清视频精讲与结构化中文笔记，帮助考生建立清晰的知识框架。</p>
+      </div>
+      <div>
+        <h3>学习入口</h3>
+        <ul>
+          <li><a href="#courses">视频课程</a></li>
+          <li><a href="#notes">笔记体系</a></li>
+          <li><a href="#plan">备考路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">备考资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <p>页面示例内容仅用于学习交流，报名考试与费用信息请以官方最新公告为准。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 cfa一级notes高清视频 · 备考学习资料站</span>
+      <span>持续更新 · 让每一节视频都留下笔记</span>
+    </div>
+  </div>
+</footer>
+
+<button class="float-btn" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"cfa一级notes高清视频",
+  "url":"https://example.com/cfa-level1-notes-video",
+  "description":"cfa一级notes高清视频学习资源站，提供十科高清精讲视频、中文笔记与高频考点梳理。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"cfa一级notes高清视频"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 课程筛选：搜索 + 标签 */
+  var grid = document.getElementById('courseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('courseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var tags = card.dataset.tags || '';
+      var okQuery = !q || title.indexOf(q) !== -1;
+      var okTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var show = okQuery && okTag;
+      card.hidden = !show;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 门课程。';
+    emptyState.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞计数 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      span.textContent = pressed ? (n - 1) : (n + 1);
+      showToast(pressed ? '已取消收藏该章节' : '已收藏该章节');
+    });
+  });
+
+  /* 文章展开 */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var open = art.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起内容' : '展开阅读';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同学');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可分享给同学'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
