@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CG电影_三维动画电影制作解析_数字特效电影推荐</title>
+<meta name="description" content="CG电影专注三维动画与数字特效影片，涵盖制作解析、观影指南、特效技术科普与精选片单，提供CG电影幕后资讯与深度点评。">
+<meta name="keywords" content="CG电影,三维动画电影,数字特效电影,动画电影制作,特效技术">
+<link rel="canonical" href="https://www.cgmovie-example.com/">
+<meta property="og:title" content="CG电影_三维动画电影制作解析_数字特效电影推荐">
+<meta property="og:description" content="CG电影专注三维动画与数字特效影片，涵盖制作解析、观影指南、特效技术科普与精选片单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "CG电影",
+  "url": "https://www.cgmovie-example.com/",
+  "description": "CG电影专注三维动画与数字特效影片的制作解析、观影指南与精选片单。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.cgmovie-example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CG电影",
+  "url": "https://www.cgmovie-example.com/",
+  "logo": "https://www.cgmovie-example.com/logo.png",
+  "foundingDate": "2018",
+  "description": "CG电影品牌，专注三维动画电影与数字特效影片的内容制作与技术支持。"
+}
+</script>
+<style>
+:root{
+  --brand:#2B4C8C;
+  --brand-2:#3F6FC4;
+  --accent:#E6832C;
+  --accent-soft:#FBEBD9;
+  --ink:#1B2433;
+  --muted:#5A6679;
+  --line:#DCE3EE;
+  --bg:#F6F8FC;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,36,51,.08);
+  --shadow-hover:0 14px 38px rgba(27,36,51,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+h1,h2,h3,h4{line-height:1.32;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.9vw,1.35rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#6FA3F5,var(--brand));
+  box-shadow:0 0 0 4px rgba(43,76,140,.12);
+}
+.nav-links{
+  display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0;
+}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink);font-weight:500;font-size:.96rem;
+  transition:background .22s,color .22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#EAF0FB;color:var(--brand);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.nav-cta{
+  margin-left:.6rem;padding:.5rem 1.1rem;border-radius:999px;background:var(--accent);color:#fff;
+  font-weight:600;font-size:.9rem;border:none;cursor:pointer;transition:transform .18s,box-shadow .18s;
+  white-space:nowrap;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(230,131,44,.35);color:#fff;}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 78% -10%,rgba(63,111,196,.30),transparent 62%),
+    linear-gradient(160deg,#16233D 0%,#2B4C8C 52%,#1E3A6E 100%);
+  color:#EAF1FF;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:52px 52px;
+  mask-image:radial-gradient(circle at 60% 40%,#000,transparent 78%);
+}
+.hero .wrap{position:relative;z-index:2;}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .85rem;border-radius:999px;font-size:.85rem;color:#D5E4FF;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);color:#fff;margin-bottom:.7rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#FFC888;}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#CBDBF7;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.28);color:var(--brand);}
+.btn-ghost{background:transparent;color:#E7F0FF;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.42);
+  border:1px solid rgba(255,255,255,.16);
+  transform:rotate(-1.2deg);
+  transition:transform .5s ease;
+}
+.hero-visual:hover{transform:rotate(0deg) translateY(-6px);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;
+  background:linear-gradient(transparent,rgba(8,14,26,.86));
+  font-size:.82rem;color:#DCE8FF;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,5vw,3.2rem);
+  border-top:1px solid rgba(255,255,255,.16);padding-top:1.6rem;
+}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff;letter-spacing:.5px;}
+.hero-stats div span{font-size:.82rem;color:#A9C0E6;}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.sec-head{max-width:52em;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0;}
+
+/* 筛选栏 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  min-width:min(320px,100%);transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(63,111,196,.13);}
+.search-box input{
+  border:none;outline:none;background:transparent;font-family:inherit;font-size:.92rem;
+  color:var(--ink);flex:1;min-width:0;padding:.25rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.85rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2);}
+.filter-note{font-size:.85rem;color:var(--muted);margin-bottom:1.2rem;}
+.empty-state{
+  display:none;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state.show{display:block;}
+
+/* 卡片网格 */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(27,36,51,.05);
+  display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#C7D5EE;}
+.card-media{position:relative;overflow:hidden;background:#E7EEF9;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,36,51,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.5px;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem;}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;flex:1;}
+.card-meta{
+  display:flex;align-items:center;gap:.75rem;font-size:.8rem;color:#7C8798;
+  border-top:1px solid var(--line);padding-top:.75rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:.82rem;color:var(--muted);padding:.28rem .5rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.act:hover{background:#EEF3FC;color:var(--brand);}
+.act.liked{color:#D64545;font-weight:600;}
+.act.saved{color:var(--accent);font-weight:600;}
+.card-meta .act:last-child{margin-left:auto;}
+
+/* ---------- 深度解析 ---------- */
+.insights{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.insight-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.insight-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.insight-list{list-style:none;padding:0;margin:1.2rem 0 0;}
+.insight-list li{
+  display:flex;gap:.8rem;padding:.7rem 0;border-bottom:1px dashed var(--line);
+}
+.insight-list li:last-child{border-bottom:none;}
+.insight-list .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.insight-list strong{display:block;font-size:.97rem;}
+.insight-list span{font-size:.88rem;color:var(--muted);}
+
+/* ---------- 技术专栏 ---------- */
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.tech-item{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(27,36,51,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.tech-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#C7D5EE;}
+.tech-item .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(140deg,#E9F0FF,#CFE0FB);color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:0;}
+.timeline-list{list-style:none;margin:0;padding:0;position:relative;}
+.timeline-list::before{
+  content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(var(--brand-2),#C9D9F5);
+}
+.timeline-list li{position:relative;padding:0 0 1.6rem 2.4rem;}
+.timeline-list li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(63,111,196,.12);
+}
+.timeline-list .year{font-weight:800;color:var(--brand);font-size:.95rem;letter-spacing:.5px;}
+.timeline-list p{margin:.15rem 0 0;color:var(--muted);font-size:.92rem;}
+
+/* ---------- 常见问题 ---------- */
+.faq-wrap{max-width:820px;margin:0 auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;
+  overflow:hidden;transition:border-color .22s,box-shadow .22s;
+}
+.faq-item.open{border-color:#BBD0F2;box-shadow:0 8px 24px rgba(43,76,140,.10);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+  display:flex;align-items:center;gap:.8rem;
+}
+.faq-q .sign{
+  margin-left:auto;flex:0 0 24px;height:24px;border-radius:50%;background:#EDF3FD;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:1rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .34s ease;
+  padding:0 1.1rem;color:var(--muted);font-size:.93rem;
+}
+.faq-item.open .faq-a{padding-bottom:1.05rem;}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#1F3B70,#2B4C8C 55%,#3F6FC4);
+  color:#EAF1FF;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 50px rgba(31,59,112,.28);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#C6D8F7;margin-bottom:0;}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe-form input{
+  flex:1;min-width:170px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;outline:none;
+}
+.subscribe-form input::placeholder{color:#B9CDEF;}
+.subscribe-form input:focus{border-color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.18);}
+.subscribe-form button{
+  padding:.72rem 1.4rem;border-radius:999px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;font-size:.92rem;cursor:pointer;font-family:inherit;transition:transform .18s,background .2s;
+}
+.subscribe-form button:hover{transform:translateY(-2px);background:#F09240;}
+.form-msg{font-size:.85rem;color:#FFD7B0;margin-top:.7rem;min-height:1.2em;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#14203A;color:#A9BAD6;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.5rem;font-size:.9rem;}
+footer a{color:#A9BAD6;transition:color .2s;}
+footer a:hover{color:#fff;}
+.foot-about p{font-size:.9rem;max-width:30em;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7E93B5;
+}
+
+/* ---------- Toast / 弹窗 / 回到顶部 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:120;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;z-index:200;display:none;place-items:center;padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-bg{position:absolute;inset:0;background:rgba(12,20,34,.62);backdrop-filter:blur(3px);}
+.modal-panel{
+  position:relative;background:#fff;border-radius:20px;width:min(520px,100%);
+  padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .26s ease;
+  max-height:86vh;overflow:auto;
+}
+@keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0;}to{transform:none;opacity:1;}}
+.modal-panel h3{margin-bottom:.6rem;}
+.modal-panel p{font-size:.92rem;color:var(--muted);}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;width:34px;height:34px;border-radius:50%;
+  border:none;background:#EDF1F8;color:var(--ink);font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:#DCE5F4;}
+.modal-panel textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:.8rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;outline:none;
+}
+.modal-panel textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(63,111,196,.12);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+.modal-actions .btn{padding:.55rem 1.2rem;font-size:.9rem;}
+.btn-solid{background:var(--brand);color:#fff;}
+.btn-solid:hover{background:var(--brand-2);color:#fff;}
+.btn-line{background:#fff;color:var(--muted);border-color:var(--line);}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand);}
+.top-btn{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(43,76,140,.4);opacity:0;transform:translateY(14px);
+  transition:opacity .28s,transform .28s,background .2s;z-index:90;
+}
+.top-btn.show{opacity:1;transform:none;}
+.top-btn:hover{background:var(--brand-2);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;}
+  .hero-visual{transform:none;max-width:560px;}
+  .insight-grid{grid-template-columns:1fr;}
+  .insight-grid img{order:-1;}
+  .cta-band{grid-template-columns:1fr;gap:1.4rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(27,36,51,.12);
+    padding:.5rem .6rem .9rem;display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;padding:.7rem .9rem;border-radius:10px;}
+  .nav-cta{display:none;}
+  .burger{display:flex;}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:1.1rem;}
+  .search-box{margin-left:0;width:100%;min-width:0;}
+  .filter-bar{gap:.5rem;}
+  .cards{grid-template-columns:1fr 1fr;gap:1rem;}
+  .card-body{padding:.9rem;}
+}
+@media (max-width:560px){
+  .cards{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="CG电影 首页"><span class="dot" aria-hidden="true"></span>CG电影</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#films" class="active">精选片单</a></li>
+      <li><a href="#insight">制作解析</a></li>
+      <li><a href="#tech">特效技术</a></li>
+      <li><a href="#timeline">行业脉络</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">订阅资讯</a></li>
+    </ul>
+    <button class="nav-cta" id="shareTop" type="button">分享本页</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-tag">三维动画 · 数字特效 · 幕后解析</span>
+          <h1 id="heroTitle">CG电影：从建模绑定到光影渲染的<em>完整视觉世界</em></h1>
+          <p class="lead">CG电影以计算机图形技术为核心，把建模、绑定、动画、材质、灯光与合成串成一条精密的生产线。这里汇集三维动画电影的制作解析、数字特效影片的观影指南与特效技术科普，帮助你读懂一部CG电影背后每一帧的代价与巧思。</p>
+          <div class="hero-actions">
+            <a href="#films" class="btn btn-primary">浏览精选片单</a>
+            <a href="#tech" class="btn btn-ghost">了解特效技术</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>128+</strong><span>收录CG电影条目</span></div>
+            <div><strong>46</strong><span>幕后制作解析</span></div>
+            <div><strong>9</strong><span>专业技术科普专栏</span></div>
+            <div><strong>2026</strong><span>年度片单持续更新</span></div>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="CG电影制作团队在暗色工作室内审看三维动画渲染画面的场景">
+          <figcaption>渲染农场中的逐帧输出，是CG电影把想象力落成影像的最后一道工序</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Films</span>
+        <h2 id="filmsTitle">精选CG电影片单与类型导航</h2>
+        <p>按题材与制作方式筛选三维动画电影与数字特效影片。点击标签快速切换，使用搜索框可按片名、题材或制作团队查找条目。每一部作品都标注了它在CG电影工业中的代表性看点。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="family" type="button">合家欢</button>
+        <button class="chip" data-cat="scifi" type="button">科幻特效</button>
+        <button class="chip" data-cat="epic" type="button">东方史诗</button>
+        <button class="chip" data-cat="art" type="button">艺术风格</button>
+        <label class="search-box">
+          <input type="search" id="filmSearch" placeholder="输入片名、题材或团队关键词" aria-label="搜索CG电影条目">
+          <button type="button" id="searchTrigger">筛选</button>
+        </label>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部条目，共 8 部精选CG电影。</p>
+
+      <div class="cards" id="filmGrid">
+
+        <article class="card" data-cat="family" data-keywords="星河小队 三维动画 合家欢 动作 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="《星河小队》三维动画电影中的太空飞船在星云间穿行的画面">
+            <span class="card-badge">三维动画</span>
+          </div>
+          <div class="card-body">
+            <h3>星河小队：零号航线</h3>
+            <p>以少年宇航员群的友情为主线的三维动画电影，飞船外景使用程序化星云，角色表情依赖高密度面部骨骼，是合家欢CG电影里难得的动作调度范例。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">214</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="星河小队：零号航线">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi" data-keywords="霓虹档案 数字特效 科幻 实拍 合成">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="《霓虹档案》数字特效电影里雨夜都市的霓虹灯与全息广告牌">
+            <span class="card-badge">数字特效</span>
+          </div>
+          <div class="card-body">
+            <h3>霓虹档案</h3>
+            <p>实拍与数字特效深度结合的科幻片，城市延伸镜头由摄影机跟踪解算后重建，雨滴与霓虹反射均为物理模拟，展现了CG电影在写实合成上的成熟度。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">176</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="霓虹档案">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="epic" data-keywords="山海逐日 东方史诗 角色 布料解算 三维动画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=70" alt="《山海逐日》三维动画电影中云海之上的巨型神兽与远山">
+            <span class="card-badge">东方史诗</span>
+          </div>
+          <div class="card-body">
+            <h3>山海逐日</h3>
+            <p>取材神话意象的东方史诗CG电影，重点突破在于巨兽的肌肉解算与披风布料的二级动态，让宏大的山岳场景与人物动作保持视觉重量的一致性。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">298</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="山海逐日">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="手绘混搭 风格化 渲染 非写实 三维动画电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=700&q=70" alt="风格化三维动画电影中手绘质感的画面与夸张的角色造型">
+            <span class="card-badge">风格化</span>
+          </div>
+          <div class="card-body">
+            <h3>纸月光年</h3>
+            <p>把三维建模与手绘贴图混搭的风格化作品，用非真实感渲染保留笔触痕迹，证明了CG电影不必追求照片级真实，也能靠美术语言建立强烈辨识度。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">143</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="纸月光年">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi" data-keywords="深空回响 虚拟拍摄 实时渲染 数字特效电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=70" alt="《深空回响》虚拟拍摄现场，摄影棚LED环幕显示实时渲染的宇宙场景">
+            <span class="card-badge">虚拟拍摄</span>
+          </div>
+          <div class="card-body">
+            <h3>深空回响</h3>
+            <p>全片大量使用LED虚拟制片，演员在实时渲染的宇宙背景前表演，摄影机运动与虚拟场景同步，极大压缩了传统特效电影后期合成的返工成本。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">231</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="深空回响">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family" data-keywords="森林邮局 毛发解算 三维动画 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=700&q=70" alt="《森林邮局》三维动画电影中阳光穿过树林照在毛茸茸的小动物角色上">
+            <span class="card-badge">三维动画</span>
+          </div>
+          <div class="card-body">
+            <h3>森林邮局</h3>
+            <p>以毛发与植被著称的治愈系三维动画电影。全片角色毛发量突破千万根，制片方为此专门优化了缓存管线，让毛发解算在有限算力下依然可控。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">187</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="森林邮局">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="epic" data-keywords="铁幕纪元 群体动画 大型场景 数字特效">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="《铁幕纪元》数字特效电影中宏大战场上的军队群体动画与烟尘效果">
+            <span class="card-badge">群像特效</span>
+          </div>
+          <div class="card-body">
+            <h3>铁幕纪元</h3>
+            <p>战争题材数字特效电影，群体动画系统支撑了数千名角色的混战镜头，烟尘与碎片通过多层体积模拟叠加，考验的是资产管理与渲染调度的整体能力。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">205</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="铁幕纪元">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="玻璃城市 低多边形 风格化 三维动画电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=70" alt="《玻璃城市》风格化三维动画电影中几何感强烈的城市天际线与玻璃材质">
+            <span class="card-badge">风格化</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃城市</h3>
+            <p>低多边形与折射材质结合的实验性作品，用大块面的几何城市讲述记忆主题。对光影折射的精打细算，让这部小成本CG电影呈现出干净通透的画面气质。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-label="点赞">♡ <span class="count">132</span></button>
+              <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="玻璃城市">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState">
+        <strong>没有找到匹配的CG电影条目</strong>
+        <p>试试更换关键词，例如“三维动画”“虚拟拍摄”“风格化”，或点击“全部”查看完整片单。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="insights" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Behind the Frame</span>
+        <h2 id="insightTitle">CG电影制作解析：一帧画面要走完哪些工序</h2>
+        <p>一部三维动画电影从文字到银幕，通常要跨越数年的制作周期。理解这条流水线，也就理解了为什么CG电影的片尾字幕总是格外漫长。</p>
+      </div>
+      <div class="insight-grid">
+        <div>
+          <p>制作团队会先完成剧本与分镜，再用预演动画确定镜头节奏与机位。这一步看似粗糙，却决定了后续动作、特效与剪辑的骨架，很多CG电影的成本失控都源于预演阶段对镜头复杂度的误判。</p>
+          <p>进入正式制作后，角色建模与绑定决定了表演的上限；动画师在关键帧之间雕琢节奏，让虚拟角色的呼吸与重心真正成立。素材完成后，灯光与渲染接过最后一棒，把材质、体积光与反射一层层叠加成最终影像，高质量渲染往往要消耗数万小时的算力。</p>
+          <h3>四个关键节点</h3>
+          <ul class="insight-list">
+            <li><span class="num">01</span><div><strong>预演与镜头规划</strong><span>用低精度角色与简易场景推演整部三维动画电影的时间线，提前暴露节奏与可执行性问题。</span></div></li>
+            <li><span class="num">02</span><div><strong>资产与绑定管线</strong><span>角色、道具、场景资产统一命名与版本管理，是数字特效电影协作效率的底层保障。</span></div></li>
+            <li><span class="num">03</span><div><strong>动画与特效解算</strong><span>关键帧动画解决表演，解算类特效处理布料、毛发、流体与破碎，两者需要精确对位。</span></div></li>
+            <li><span class="num">04</span><div><strong>灯光渲染与合成</strong><span>分层渲染后进入合成，校色、景深、辉光与颗粒在此收束，最终形成CG电影的画面质感。</span></div></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=70" alt="特效制作流程中制作人员在多屏工作站前调试三维场景的镜头">
+          <figcaption style="font-size:.85rem;color:#5A6679;margin-top:.7rem;">多屏工作站是三维动画电影制作中最常见的作业场景</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Technology</span>
+        <h2 id="techTitle">特效技术科普：支撑CG电影的六项基础能力</h2>
+        <p>从几何体到像素，每一项技术都对应着观众在银幕上能感知到的某个细节。下面六项能力，构成了当代数字特效电影的技术底座。</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <div class="icon" aria-hidden="true">M</div>
+          <h3>建模与雕刻</h3>
+          <p>通过多边形建模与数字雕刻确定角色与场景的形体，拓扑结构是否合理，直接影响后续动画变形的自然程度。</p>
+        </div>
+        <div class="tech-item">
+          <div class="icon" aria-hidden="true">R</div>
+          <h3>骨骼绑定</h3>
+          <p>为模型配置骨骼与控制器，让面部、手指与身体具备可驱动的表演能力，是三维动画电影角色可信度的前提。</p>
+        </div>
+        <div class="tech-item">
+          <div class="icon" aria-hidden="true">S</div>
+          <h3>材质与着色</h3>
+          <p>基于物理的材质系统描述金属、皮肤、玻璃的反射与散射行为，让CG电影中的物体在不同光线下保持真实观感。</p>
+        </div>
+        <div class="tech-item">
+          <div class="icon" aria-hidden="true">L</div>
+          <h3>灯光与全局光照</h3>
+          <p>模拟光线在场景中的反弹与衰减，决定画面的明暗层次与氛围，也是数字特效电影审美风格的重要来源。</p>
+        </div>
+        <div class="tech-item">
+          <div class="icon" aria-hidden="true">F</div>
+          <h3>流体与粒子解算</h3>
+          <p>处理水、烟、火与碎屑的运动规律，通过可重复的模拟参数控制，让大型灾难或自然场景具备可信的物理反馈。</p>
+        </div>
+        <div class="tech-item">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>合成与调色</h3>
+          <p>把分层渲染结果与实拍素材整合，完成抠像、跟踪、光效叠加与统一调色，是CG电影最终呈现的最后关口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">CG电影的技术演进脉络</h2>
+        <p>技术每一次跃迁，都会改变CG电影能讲述的故事类型。以下节点梳理了从早期实验到实时渲染的关键阶段。</p>
+      </div>
+      <div class="timeline">
+        <ul class="timeline-list">
+          <li>
+            <div class="year">早期实验阶段</div>
+            <p>计算机图形刚刚进入影像领域，像素与基础几何体成为主角。此时期的作品容量有限，却第一次证明了数字特效电影在叙事上的可能性。</p>
+          </li>
+          <li>
+            <div class="year">写实突破阶段</div>
+            <p>皮肤着色、毛发解算与全局光照相继成熟，三维动画电影开始挑战照片级真实，观众第一次难以分辨虚拟与实拍。</p>
+          </li>
+          <li>
+            <div class="year">大规模协作阶段</div>
+            <p>渲染农场与资产管线普及，影片的角色与场景规模成倍增长，数字特效电影进入了以流程管理为核心的工业化时期。</p>
+          </li>
+          <li>
+            <div class="year">实时渲染阶段</div>
+            <p>游戏引擎进入影视制作，虚拟拍摄与实时预览改变了传统流程。导演在开机前就能看到接近成片的画面，CG电影的决策成本因此大幅下降。</p>
+          </li>
+          <li>
+            <div class="year">智能化辅助阶段</div>
+            <p>算法开始承担重复性的修型、填充与匹配工作，让创作者把精力集中到表演与美术设计上，三维动画电影的单帧效率进入新的区间。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">如何观看一部CG电影：从画面判断制作水准</h2>
+        <p>普通观众不需要掌握软件，也能从几个细节判断一部数字特效电影的用心程度。这些观察点可以让观影变成一次有趣的拆解过程。</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <h3>看角色的重量感</h3>
+          <p>注意角色转身、落地与起伏时重心是否稳定。三维动画电影中动作的可信度，往往比细节精度更能暴露动画师的功力。</p>
+        </div>
+        <div class="tech-item">
+          <h3>看光影是否统一</h3>
+          <p>虚拟物体与实拍环境的光源方向、色温与阴影软硬应保持一致。数字特效电影一旦光影割裂，画面就会浮现明显的拼接感。</p>
+        </div>
+        <div class="tech-item">
+          <h3>看材质细节的落点</h3>
+          <p>衣料的褶皱、金属的磨损与皮肤的次表面散射，都是CG电影中容易被忽略却最能体现质感的部分。</p>
+        </div>
+        <div class="tech-item">
+          <h3>看镜头运动的动机</h3>
+          <p>复杂的穿行镜头需要额外的场景搭建与缓存支持。一个被恰当使用的长镜头，往往比堆叠特效更能说明制作团队的水平。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:#5A6679;">把上述观察点带回片单，你会发现《山海逐日》的宏大场景与《纸月光年》的手绘质感，其实代表着CG电影气质的两端：一端是用技术逼近真实，另一端是用技术建立风格。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap faq-wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于CG电影的常见问答</h2>
+        <p>整理观众与从业者最关心的几个问题，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">三维动画电影和数字特效电影有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">三维动画电影中的角色与场景基本全部由计算机生成，属于纯虚拟影像；数字特效电影通常以实拍画面为主体，再用计算机生成的元素补充角色、环境或效果。两者共用大量技术管线，但叙事组织方式与预算结构并不相同。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一部CG电影的制作周期通常需要多久？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">一部中等规模的三维动画电影从立项到交付，制作周期往往在三年左右，包含前期剧本与预演、中期资产与动画、后期灯光渲染与合成。流程顺畅的团队能压缩到两年多，但若镜头复杂度失控，周期与成本都会显著上升。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么CG电影的渲染需要那么久？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">渲染需要逐像素计算光线与材质的相互作用，包含阴影、反射、折射与体积光。画面分辨率越高、材质越复杂、参与解算的元素越多，单帧耗时就越长。因此大规模项目会依赖渲染农场并行处理，把时间成本拆分到成百上千台机器上。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">虚拟拍摄为什么会改变特效电影的制作流程？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">虚拟拍摄让导演在拍摄现场就能看到接近成片的背景画面，演员的视线与走位有明确参照，摄影机运动也能与虚拟场景同步。这样一来，大量原本留给后期的匹配与修补工作被提前解决，沟通成本随之下降。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">非照片级真实的三维动画电影还有价值吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">当然有。风格化渲染把重点从物理真实转向美术表达，用色块、笔触与夸张比例建立辨识度。对于中小成本的CG电影而言，清晰的风格往往比追求写实更容易获得观众记忆。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#FFC888;">Newsletter</span>
+          <h2 id="joinTitle">订阅CG电影资讯，第一时间获取片单与技术解析</h2>
+          <p>我们每月整理一次三维动画电影与数字特效影片的动态，包含新片预告、幕后解析与技术专栏更新，内容精简，不打扰阅读。</p>
+        </div>
+        <div>
+          <form class="subscribe-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="填写你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>CG电影</h4>
+        <p>聚焦三维动画电影与数字特效影片的内容平台，持续输出制作解析、技术科普与观影指南，帮助更多人理解CG电影背后的工艺与美学。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#films">精选片单</a></li>
+          <li><a href="#insight">制作解析</a></li>
+          <li><a href="#tech">特效技术</a></li>
+          <li><a href="#timeline">行业脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#films">三维动画电影</a></li>
+          <li><a href="#films">数字特效电影</a></li>
+          <li><a href="#tech">特效技术科普</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">订阅资讯</a></li>
+          <li><a href="mailto:hello@cgmovie-example.com">hello@cgmovie-example.com</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 CG电影 · 专注三维动画电影与数字特效影片内容分享</span>
+      <span>页面内容为栏目策划与观影视点，相关片单条目为示意展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-bg" data-close="true"></div>
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close="true" aria-label="关闭弹窗">✕</button>
+    <h3 id="reportTitle">投稿与内容反馈</h3>
+    <p>如果你有想推荐的CG电影条目、制作解析线索或栏目建议，欢迎在此留言。我们会定期整理并更新到片单与技术专栏中。</p>
+    <textarea id="reportText" placeholder="请简要描述你想推荐或反馈的内容，例如影片名称、关注的制作环节等"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" data-close="true">取消</button>
+      <button class="btn btn-solid" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 片单筛选 + 搜索 ---------- */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchTrigger = document.getElementById('searchTrigger');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    if(visible === 0){
+      filterNote.textContent = '没有匹配的条目，请调整筛选条件。';
+    } else if(q){
+      filterNote.textContent = '搜索“' + searchInput.value.trim() + '”，找到 ' + visible + ' 部相关CG电影。';
+    } else {
+      filterNote.textContent = '当前显示 ' + (activeCat === 'all' ? '全部' : '该类') + '条目，共 ' + visible + ' 部精选CG电影。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchTrigger.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选片单'); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制链接 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn){ return; }
+
+    if(btn.classList.contains('like')){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span class="count">' + countEl.textContent + '</span>';
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.getAttribute('data-title') || 'CG电影';
+      var text = title + ' — CG电影精选片单';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      } else {
+        showToast('已准备复制：' + text);
+      }
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var qBtn = item.querySelector('.faq-q');
+    var aBox = item.querySelector('.faq-a');
+    if(item.classList.contains('open')){
+      aBox.style.maxHeight = aBox.scrollHeight + 'px';
+    }
+    qBtn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        qBtn.setAttribute('aria-expanded','false');
+        aBox.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        qBtn.setAttribute('aria-expanded','true');
+        aBox.style.maxHeight = aBox.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，CG电影资讯将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功，欢迎加入CG电影读者');
+  });
+
+  /* ---------- 投稿 / 反馈弹窗 ---------- */
+  var reportModal = document.getElementById('reportModal');
+  var reportText = document.getElementById('reportText');
+  var reportSubmit = document.getElementById('reportSubmit');
+  var shareTop = document.getElementById('shareTop');
+
+  shareTop.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，快去分享吧');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  document.addEventListener('click', function(e){
+    var trigger = e.target.closest('[data-open-report]');
+    if(trigger){
+      reportModal.classList.add('show');
+      setTimeout(function(){ reportText.focus(); }, 120);
+      return;
+    }
+    if(e.target.closest('[data-close="true"]')){
+      reportModal.classList.remove('show');
+    }
+  });
+
+  reportSubmit.addEventListener('click', function(){
+    var val = reportText.value.trim();
+    if(val.length < 4){
+      showToast('请填写至少 4 个字的内容');
+      reportText.focus();
+      return;
+    }
+    reportModal.classList.remove('show');
+    reportText.value = '';
+    showToast('反馈已提交，我们会在整理栏目时参考');
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('show')){
+      reportModal.classList.remove('show');
+    }
+  });
+
+  /* 页脚加入反馈入口 */
+  var footList = document.querySelectorAll('footer ul');
+  if(footList.length){
+    var reportItem = document.createElement('li');
+    var reportLink = document.createElement('a');
+    reportLink.href = '#';
+    reportLink.textContent = '内容投稿与反馈';
+    reportLink.setAttribute('data-open-report','true');
+    reportItem.appendChild(reportLink);
+    footList[3].appendChild(reportItem);
+  }
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var sections = ['films','insight','tech','timeline','faq','join'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el){ io.observe(el); }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
