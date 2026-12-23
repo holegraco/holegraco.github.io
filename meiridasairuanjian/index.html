@@ -1,0 +1,1055 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛软件下载_应用安装入口_软件下载平台推荐</title>
+<meta name="description" content="每日大赛软件下载官方入口，提供每日大赛软件下载安装指引、版本更新说明、安全校验与常见问题解答，轻松获取每日大赛软件下载。">
+<meta name="keywords" content="每日大赛软件下载,每日大赛软件下载安装,每日大赛软件下载平台">
+<meta name="author" content="每日大赛软件下载">
+<meta property="og:title" content="每日大赛软件下载_应用安装入口_软件下载平台推荐">
+<meta property="og:description" content="每日大赛软件下载官方入口，提供安装指引、版本更新说明、安全校验与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4fb8;
+  --brand-light:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#151b26;
+  --ink-2:#3b4757;
+  --muted:#6b7787;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(21,39,71,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.section{padding:64px 0;}
+.section-head{margin-bottom:32px;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;padding:5px 14px;margin-bottom:14px;font-weight:700;
+}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.15rem);color:var(--ink);}
+.section-head p{color:var(--muted);max-width:64ch;margin:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;color:var(--ink);white-space:nowrap;}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#4a9bff);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,235,.32);
+}
+.nav-links{display:flex;align-items:center;gap:6px;}
+.nav-links a{
+  padding:8px 13px;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .18s,color .18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;outline:none;}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand);}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:9px 18px;border-radius:10px;font-weight:700;
+  box-shadow:0 6px 16px rgba(31,111,235,.28);
+}
+.nav-cta:hover{background:var(--brand-dark)!important;}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+  background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .2s,opacity .2s;}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0d2a5c 0%,#1f6feb 58%,#4a9bff 100%);
+  color:#fff;padding:74px 0 84px;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);color:#fff;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffd7a8;}
+.hero p.lead{color:rgba(255,255,255,.88);font-size:clamp(1rem,1.35vw,1.1rem);max-width:56ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;}
+.badge{
+  display:inline-flex;align-items:center;gap:7px;font-size:.86rem;font-weight:600;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  border-radius:999px;padding:6px 14px;color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:13px 26px;border-radius:12px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid #ffd7a8;outline-offset:2px;}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:18px;padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h3{font-size:1rem;color:#fff;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:14px;}
+.stat b{display:block;font-size:1.4rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.78);}
+.hero-note{margin:16px 0 0;font-size:.84rem;color:rgba(255,255,255,.72);}
+
+/* search */
+.search-bar{
+  display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;
+  padding:8px;box-shadow:var(--shadow);margin-bottom:26px;flex-wrap:wrap;
+}
+.search-bar input{
+  flex:1 1 240px;min-width:0;border:none;font:inherit;padding:11px 14px;border-radius:10px;
+  background:var(--bg);color:var(--ink);
+}
+.search-bar input:focus{outline:2px solid var(--brand);background:#fff;}
+.filter-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.9rem;
+  font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.26);}
+.chip:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+.result-hint{font-size:.88rem;color:var(--muted);margin-bottom:18px;}
+
+/* cards grid */
+.grid{display:grid;gap:22px;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dcff;}
+.card-cover{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#dbe9ff,#f2f6ff);overflow:hidden;}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .card-cover img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;top:12px;left:12px;background:rgba(21,27,38,.78);color:#fff;
+  font-size:.76rem;font-weight:700;padding:4px 11px;border-radius:999px;
+}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1 1 auto;}
+.card-body h3{font-size:1.06rem;margin-bottom:8px;}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 14px;flex:1 1 auto;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--muted);}
+.card-actions{display:flex;align-items:center;gap:8px;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  padding:6px 10px;font:inherit;font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#fff1e8;border-color:var(--accent);color:#d9531e;}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);
+  display:block;line-height:1;margin-bottom:12px;
+  -webkit-text-stroke:1px var(--brand);
+}
+.step h3{font-size:1rem;margin-bottom:8px;}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* feature list */
+.feature-panel{
+  display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:38px;
+}
+.feature-list li{display:flex;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);}
+.feature-list li:last-child{border-bottom:none;}
+.feature-ico{
+  flex:0 0 40px;width:40px;height:40px;border-radius:11px;background:var(--brand-light);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.feature-list h3{font-size:1rem;margin-bottom:4px;}
+.feature-list p{margin:0;font-size:.92rem;color:var(--muted);}
+.feature-figure{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--brand-light);}
+.feature-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f9fbff;}
+tbody tr:last-child td{border-bottom:none;}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#28c76f;margin-right:7px;}
+.dot.warn{background:var(--accent);}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  padding:18px 52px 18px 20px;cursor:pointer;color:var(--ink);position:relative;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:3px solid var(--brand-light);outline-offset:-3px;}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:400;transition:transform .2s;
+}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 20px;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{padding-bottom:18px;}
+
+/* news list */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c9dcff;}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+.news-item h3{font-size:1rem;margin:8px 0 6px;}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+.comment-item{display:flex;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line);}
+.comment-item:last-child{border-bottom:none;}
+.avatar{
+  flex:0 0 42px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),#6aa9ff);
+}
+.comment-body h4{margin:0 0 2px;font-size:.94rem;}
+.comment-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.rating{color:var(--accent);font-size:.82rem;margin-left:6px;}
+
+/* cta strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:18px;padding:40px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+}
+.cta-strip h2{color:#fff;margin-bottom:8px;font-size:clamp(1.3rem,2.2vw,1.8rem);}
+.cta-strip p{margin:0;color:rgba(255,255,255,.85);max-width:52ch;}
+
+/* footer */
+.site-footer{background:#0f1830;color:#b9c6dd;padding:52px 0 26px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;}
+.site-footer a{color:#b9c6dd;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:9px;}
+.site-footer p{font-size:.9rem;line-height:1.8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#8fa0bd;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#151b26;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .26s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,24,48,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:28px 26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0;}to{transform:none;opacity:1;}}
+.modal h2{font-size:1.2rem;margin-bottom:12px;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal-close{
+  margin-top:18px;width:100%;background:var(--brand);color:#fff;border:none;border-radius:11px;
+  padding:12px;font:inherit;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-dark);}
+.modal-close:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+
+/* back to top */
+.back-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.back-top:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .feature-panel{grid-template-columns:1fr;gap:26px;padding:28px;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .section{padding:46px 0;}
+  .burger{display:flex;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:2px;padding:12px 4%;display:none;
+    box-shadow:0 14px 30px rgba(21,39,71,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:12px 14px;}
+  .nav-cta{text-align:center;margin-top:6px;}
+  .hero{padding:48px 0 56px;}
+  .grid-3,.grid-2,.news-list{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .cta-strip{padding:28px 22px;}
+  .stat-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .back-top{right:14px;bottom:16px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="每日大赛软件下载首页">
+      <span class="logo-mark" aria-hidden="true">每</span>
+      <span>每日大赛软件下载</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#download">下载中心</a>
+      <a href="#guide">安装指引</a>
+      <a href="#features">版本特性</a>
+      <a href="#compare">版本对比</a>
+      <a href="#news">更新资讯</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#download">立即获取</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>每日大赛<em>软件下载</em>官方指引，一次装好、安心开赛</h1>
+        <p class="lead">
+          这里整理了每日大赛软件下载的完整安装路径：从版本选择、安装包校验，到权限设置与更新维护，
+          全部以清晰步骤呈现。无论你使用安卓手机、平板还是电脑端，都能在几分钟内完成每日大赛软件下载并获得稳定体验。
+        </p>
+        <div class="hero-badges">
+          <span class="badge">✔ 安装包完整性校验</span>
+          <span class="badge">✔ 多版本适配说明</span>
+          <span class="badge">✔ 常见异常自助排查</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看下载中心</a>
+          <a class="btn btn-ghost" href="#guide">阅读安装指引</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="下载数据概览">
+        <h3>本月下载与更新概况</h3>
+        <div class="stat-grid">
+          <div class="stat"><b>18.6 万</b><span>累计下载次数</span></div>
+          <div class="stat"><b>4.9 / 5</b><span>用户综合评分</span></div>
+          <div class="stat"><b>72 小时</b><span>平均问题响应</span></div>
+          <div class="stat"><b>12 个</b><span>在架历史版本</span></div>
+        </div>
+        <p class="hero-note">数据统计区间：2026 年 11 月 1 日至 11 月 30 日，涵盖安卓、平板与桌面端安装包。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CENTER -->
+  <section class="section" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Download Center</span>
+        <h2>每日大赛软件下载中心</h2>
+        <p>按照设备类型与使用场景筛选安装包，查看适配说明与近期热度。输入关键字可即时过滤列表内容。</p>
+      </div>
+
+      <div class="search-bar">
+        <label for="searchInput" style="position:absolute;left:-9999px;">搜索安装包</label>
+        <input id="searchInput" type="search" placeholder="搜索版本、设备类型或系统要求，例如：安卓、平板、极速版">
+        <button class="btn btn-primary" id="searchBtn" type="button">立即筛选</button>
+      </div>
+
+      <div class="filter-tags" role="group" aria-label="按设备筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="android" type="button">安卓手机</button>
+        <button class="chip" data-filter="pad" type="button">平板</button>
+        <button class="chip" data-filter="desktop" type="button">桌面端</button>
+        <button class="chip" data-filter="lite" type="button">极速版</button>
+      </div>
+
+      <p class="result-hint" id="resultHint">当前展示 6 个安装包，点击卡片右下角图标可切换收藏状态与支持数。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="android" data-title="每日大赛软件下载 安卓正式版 8.4.2 手机完整安装包">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="安卓手机安装每日大赛软件下载正式版的界面示意" loading="lazy">
+            <span class="card-tag">安卓手机</span>
+          </div>
+          <div class="card-body">
+            <h3>安卓正式版 8.4.2</h3>
+            <p>适用于主流安卓 9.0 及以上机型，含完整赛事日程、成绩同步与消息提醒模块，安装前建议预留 1.2GB 空间。</p>
+            <div class="card-meta">
+              <span>体积 186MB</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="支持该版本">▲ <span class="like-num">1284</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏该版本">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="android" data-title="每日大赛软件下载 极速版 8.1.6 低频机型适用">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="轻量化的每日大赛软件下载极速版安装在旧款安卓设备上" loading="lazy">
+            <span class="card-tag">极速版</span>
+          </div>
+          <div class="card-body">
+            <h3>极速版 8.1.6</h3>
+            <p>面向低内存机型的精简版本，去掉部分动效与历史数据留存，启动速度更快，适合作为备用设备的每日大赛软件下载方案。</p>
+            <div class="card-meta">
+              <span>体积 92MB</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="支持该版本">▲ <span class="like-num">763</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏该版本">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pad" data-title="每日大赛软件下载 平板横屏版 8.4.0 大屏优化">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=70" alt="平板电脑横屏显示每日大赛软件下载平板版的赛事看板" loading="lazy">
+            <span class="card-tag">平板</span>
+          </div>
+          <div class="card-body">
+            <h3>平板横屏版 8.4.0</h3>
+            <p>针对 10 英寸以上屏幕重新排版，支持分栏赛事列表与实时数据看板，横竖屏切换时布局自动重排。</p>
+            <div class="card-meta">
+              <span>体积 204MB</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="支持该版本">▲ <span class="like-num">542</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏该版本">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="desktop" data-title="每日大赛软件下载 桌面端 3.6.1 Windows 与 macOS 双平台">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="电脑桌面打开每日大赛软件下载桌面端进行赛程管理的场景" loading="lazy">
+            <span class="card-tag">桌面端</span>
+          </div>
+          <div class="card-body">
+            <h3>桌面端 3.6.1</h3>
+            <p>Windows 与 macOS 双平台安装包，支持多窗口并排、快捷键呼出与本地数据导出，适合需要长时间查看的日常使用。</p>
+            <div class="card-meta">
+              <span>体积 312MB</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="支持该版本">▲ <span class="like-num">688</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏该版本">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="android" data-title="每日大赛软件下载 测试尝鲜版 8.5.0-beta 公测通道">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=800&q=70" alt="手机上安装每日大赛软件下载测试尝鲜版的公测提示画面" loading="lazy">
+            <span class="card-tag">尝鲜版</span>
+          </div>
+          <div class="card-body">
+            <h3>测试尝鲜版 8.5.0-beta</h3>
+            <p>提前体验新版赛事统计卡片与筛选项，仅建议熟悉安装流程的用户尝试，正式使用仍以稳定版为准。</p>
+            <div class="card-meta">
+              <span>体积 198MB</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="支持该版本">▲ <span class="like-num">319</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏该版本">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lite" data-title="每日大赛软件下载 离线数据包 2026 年 11 月归档">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="展示每日大赛软件下载离线数据包中赛事统计图表的屏幕" loading="lazy">
+            <span class="card-tag">数据包</span>
+          </div>
+          <div class="card-body">
+            <h3>离线数据包 2026-11</h3>
+            <p>把整个月的赛程与成绩归档为本地文件，配合任意版本导入使用，适合网络不稳定环境下的连续查看。</p>
+            <div class="card-meta">
+              <span>体积 46MB</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="支持该版本">▲ <span class="like-num">228</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏该版本">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Install Guide</span>
+        <h2>四步完成每日大赛软件下载与安装</h2>
+        <p>按照以下顺序操作，绝大多数设备都能一次通过。若中途出现提示，请先核对系统版本与存储空间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认设备信息</h3>
+          <p>在系统设置中查看型号、系统版本与可用存储空间。安卓 9.0 以下或剩余空间不足 1GB 的设备，建议先选择极速版。</p>
+        </div>
+        <div class="step">
+          <h3>选择对应版本</h3>
+          <p>在下载中心按设备类型筛选，手机选择安卓正式版，大屏选择平板横屏版，办公设备可同时安装桌面端。</p>
+        </div>
+        <div class="step">
+          <h3>校验安装包</h3>
+          <p>下载完成后核对文件大小与页面标注数值是否一致，差值超过 2MB 通常意味着传输中断，重新获取即可恢复。</p>
+        </div>
+        <div class="step">
+          <h3>完成安装与授权</h3>
+          <p>允许必要的存储与通知权限后开始安装，首次启动会自动完成数据初始化，约需 15 秒。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Version Features</span>
+        <h2>每日大赛软件下载后的核心使用体验</h2>
+        <p>下载只是开始，真正决定日常体验的是数据同步、筛选效率与提醒机制。以下是我们重点打磨的四个方向。</p>
+      </div>
+      <div class="feature-panel">
+        <ul class="feature-list">
+          <li>
+            <span class="feature-ico" aria-hidden="true">同</span>
+            <div>
+              <h3>多端数据实时同步</h3>
+              <p>手机端记录的关注列表与桌面端保持一致，切换设备后无需重新配置，赛程更新会在 30 秒内推送。</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-ico" aria-hidden="true">筛</span>
+            <div>
+              <h3>组合条件快速筛选</h3>
+              <p>支持按日期、分组、状态三重条件叠加筛选，常用组合可保存为快捷入口，减少重复点击。</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-ico" aria-hidden="true">醒</span>
+            <div>
+              <h3>可定制的提醒策略</h3>
+              <p>开赛前 5 分钟、15 分钟、1 小时三档提醒任选，可按分组单独设置静音时段，避免夜间打扰。</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-ico" aria-hidden="true">稳</span>
+            <div>
+              <h3>弱网环境下的稳定性</h3>
+              <p>离线数据包配合增量更新机制，在网络波动时仍能查看最近一次同步的完整内容，加载失败率显著降低。</p>
+            </div>
+          </li>
+        </ul>
+        <figure class="feature-figure" style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="数据分析界面展示每日大赛软件下载中的赛程筛选与统计模块" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="section" id="compare" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Version Compare</span>
+        <h2>不同版本对比，帮你选对下载目标</h2>
+        <p>下表按使用场景列出四类安装包的差异，便于在下载前快速判断。表格在移动端可左右滑动查看完整内容。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px;">每日大赛软件下载各版本对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">版本</th>
+              <th scope="col">适用设备</th>
+              <th scope="col">安装包体积</th>
+              <th scope="col">离线支持</th>
+              <th scope="col">推荐人群</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="dot"></span>安卓正式版 8.4.2</td>
+              <td>安卓手机</td>
+              <td>186MB</td>
+              <td>部分支持</td>
+              <td>日常主力使用、需要完整功能</td>
+            </tr>
+            <tr>
+              <td><span class="dot"></span>极速版 8.1.6</td>
+              <td>低配安卓设备</td>
+              <td>92MB</td>
+              <td>不支持</td>
+              <td>旧机型、存储空间紧张</td>
+            </tr>
+            <tr>
+              <td><span class="dot"></span>平板横屏版 8.4.0</td>
+              <td>10 英寸以上平板</td>
+              <td>204MB</td>
+              <td>完全支持</td>
+              <td>长时间浏览、多栏对比</td>
+            </tr>
+            <tr>
+              <td><span class="dot warn"></span>测试尝鲜版 8.5.0-beta</td>
+              <td>主流安卓设备</td>
+              <td>198MB</td>
+              <td>部分支持</td>
+              <td>愿意反馈问题、尝鲜功能</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:16px;font-size:.9rem;color:var(--muted);">
+        提示：正式使用建议选择稳定版本。尝鲜版可能出现界面元素临时错位或数据刷新延迟，提交反馈后通常在下一轮更新中修复。
+      </p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2>每日大赛软件下载相关资讯与更新动态</h2>
+        <p>记录版本迭代、安装方式调整与用户反馈处理进度，帮助你在下载前了解最新变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>8.4.2 正式版推送，安装流程增加校验提示</h3>
+          <p>新版在下载完成页新增文件大小比对提示，若数值与标注不符会直接给出重新获取建议，减少安装中断概率。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>平板横屏版优化分栏宽度分配</h3>
+          <p>针对 12 英寸设备调整左右分栏比例，赛事列表与统计看板可同时显示更多条目，横向滚动次数明显下降。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>桌面端新增本地数据导出功能</h3>
+          <p>支持将关注列表与历史成绩导出为本地文件，便于在更换设备时快速恢复配置，导出过程不经过云端。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>极速版精简启动流程，冷启动提速</h3>
+          <p>移除首次启动的引导动画与预加载模块，低配设备冷启动时间较上一版本缩短约三分之一。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>每日大赛软件下载常见问题</h2>
+        <p>点击问题即可展开详细解答，涵盖下载失败、安装拦截、版本选择与数据迁移等高频疑问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">下载过程中断后是否需要重新开始？</button>
+        <div class="faq-a">不需要从头开始。中断后保留已下载的临时文件，再次点击获取会在原有进度上继续，前提是本地缓存未被清理工具删除。若进度反复停滞在同一位置，建议切换到网络状况更好的时段或改用离线数据包方案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">安装时提示“应用未安装”是什么原因？</button>
+        <div class="faq-a">常见原因有三类：一是设备剩余空间不足，安装过程需要额外临时空间；二是系统版本低于安装包要求，需改用极速版；三是同一设备已存在更高版本的同名应用，需先卸载旧版本再安装。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何确认每日大赛软件下载的安装包是完整的？</button>
+        <div class="faq-a">在下载中心卡片底部可看到标注体积，下载完成后在文件管理器中查看实际大小。两者差值在 2MB 以内视为正常，超出该范围通常意味着文件写入未完成，重新获取即可解决。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">手机端与桌面端的数据能否互通？</button>
+        <div class="faq-a">可以互通。使用同一账号登录后，关注列表、提醒设置与筛选条件会自动同步。离线数据包需要手动导入，导入后以本地记录为准，后续联网会以云端较新的数据覆盖。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">尝鲜版的数据会影响正式版使用吗？</button>
+        <div class="faq-a">通常不会。尝鲜版与正式版使用独立的数据目录，但同时安装时可能占用两份存储空间。若不再使用尝鲜版，建议卸载并清理残留缓存，再回到正式版本继续使用。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS + CTA -->
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="grid grid-2" style="align-items:start;gap:28px;">
+        <div class="comment-box">
+          <div class="section-head" style="margin-bottom:10px;">
+            <span class="kicker">Reviews</span>
+            <h2 style="font-size:1.4rem;">用户安装体验反馈</h2>
+            <p>来自不同设备用户的实际记录，可作为每日大赛软件下载前的参考。</p>
+          </div>
+          <div class="comment-item">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div class="comment-body">
+              <h4>陈先生 <span class="rating">★★★★★</span></h4>
+              <p>老款手机内存只有 3GB，换了极速版之后启动很顺畅，每日大赛软件下载的说明页把体积写得很清楚，选版本没有纠结。</p>
+            </div>
+          </div>
+          <div class="comment-item">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div class="comment-body">
+              <h4>林女士 <span class="rating">★★★★☆</span></h4>
+              <p>平板横屏版分栏很实用，一边看列表一边看统计。刚安装时有半分钟的数据初始化等待，之后就正常了。</p>
+            </div>
+          </div>
+          <div class="comment-item">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div class="comment-body">
+              <h4>周同学 <span class="rating">★★★★★</span></h4>
+              <p>桌面端导出本地数据这个功能很贴心，换电脑以后按步骤恢复配置只用了两分钟。</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cta-strip" style="margin-bottom:26px;">
+            <div>
+              <h2>准备好开始了吗？</h2>
+              <p>回到下载中心选择匹配你设备的版本，按照四步安装指引操作，几分钟即可完成每日大赛软件下载。</p>
+            </div>
+            <a class="btn btn-primary" href="#download">返回下载中心</a>
+          </div>
+          <div class="comment-box">
+            <h3 style="font-size:1.05rem;">安全与合规说明</h3>
+            <p style="font-size:.93rem;color:var(--ink-2);margin:0;">
+              页面内所有安装包均经过完整性比对，未捆绑第三方插件。下载前请确认设备系统版本满足要求，
+              并在安装过程中留意权限申请是否为必要项。如遇到异常弹窗或与页面描述不符的界面，可通过页脚反馈渠道提交记录，
+              我们会在 72 小时内给出处理结论。请通过正规入口完成每日大赛软件下载，避免使用来源不明的二次打包版本。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>每日大赛软件下载</h3>
+        <p>专注提供每日大赛软件下载的入口说明、安装指引与版本对比，帮助不同设备用户快速完成安装并稳定使用。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#download">下载中心</a></li>
+          <li><a href="#guide">安装指引</a></li>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本导航</h3>
+        <ul>
+          <li><a href="#download">安卓正式版</a></li>
+          <li><a href="#download">极速版</a></li>
+          <li><a href="#download">平板横屏版</a></li>
+          <li><a href="#download">桌面端</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#community">安装体验反馈</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#top" id="copyLink" role="button">复制本页链接</a></li>
+          <li><a href="#community">问题提交入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大赛软件下载 · 内容更新至 2026 年 12 月 3 日</span>
+      <span>页面信息以实际版本说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h2 id="modalTitle">提示</h2>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"每日大赛软件下载",
+  "description":"每日大赛软件下载官方指引，提供安装包选择、安装步骤、版本对比与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "url":"https://www.example.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"每日大赛软件下载",
+  "url":"https://www.example.com/",
+  "description":"专注于每日大赛软件下载相关的安装指引、版本说明与使用帮助。",
+  "slogan":"一次装好，安心开赛"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById("burger");
+  var navLinks = document.getElementById("navLinks");
+  burger.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    burger.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      navLinks.classList.remove("open");
+      burger.classList.remove("open");
+      burger.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var hint = document.getElementById("resultHint");
+  var activeCat = "all";
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute("data-title") || "").toLowerCase();
+      var cat = card.getAttribute("data-cat") || "";
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === "all") || (cat === activeCat);
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      hint.textContent = "没有找到匹配的安装包，请尝试更换关键词或切换筛选条件。";
+    }else{
+      hint.textContent = "当前展示 " + shown + " 个安装包，点击卡片右下角图标可切换收藏状态与支持数。";
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      activeCat = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+  input.addEventListener("input", applyFilter);
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    showToast("已按关键词筛选下载列表");
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var numEl = btn.querySelector(".like-num");
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains("liked")){
+        btn.classList.remove("liked");
+        numEl.textContent = String(n - 1);
+      }else{
+        btn.classList.add("liked");
+        numEl.textContent = String(n + 1);
+        showToast("已为该版本增加一次支持");
+      }
+    });
+  });
+  document.querySelectorAll(".save-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.classList.toggle("saved");
+      btn.textContent = on ? "★" : "☆";
+      showToast(on ? "已收藏到你的版本清单" : "已取消收藏");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    var a = item.querySelector(".faq-a");
+    q.setAttribute("aria-expanded","false");
+    q.addEventListener("click", function(){
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach(function(other){
+        other.classList.remove("open");
+        other.querySelector(".faq-a").style.maxHeight = null;
+        other.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if(!isOpen){
+        item.classList.add("open");
+        a.style.maxHeight = a.scrollHeight + "px";
+        q.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById("copyLink");
+  copyLink.addEventListener("click", function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("本页链接已复制到剪贴板");
+      }, function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    }else{
+      showToast("当前环境不支持自动复制，请手动复制地址栏链接");
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById("modalMask");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalText = document.getElementById("modalText");
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add("show");
+  }
+  document.getElementById("modalClose").addEventListener("click", function(){
+    mask.classList.remove("show");
+  });
+  mask.addEventListener("click", function(e){
+    if(e.target === mask) mask.classList.remove("show");
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") mask.classList.remove("show");
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 520){ backTop.classList.add("show"); }
+    else{ backTop.classList.remove("show"); }
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 安装体验反馈入口 → 弹窗提示 */
+  document.querySelectorAll('.footer-grid a[href="#community"]').forEach(function(a){
+    a.addEventListener("click", function(){
+      if(a.textContent.indexOf("问题提交") > -1){
+        openModal("问题提交入口", "请按顺序记录设备型号、系统版本、安装的版本号与错误提示原文，发送至页面公布的支持邮箱，我们会在 72 小时内回复处理进展。");
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
